@@ -1,0 +1,41 @@
+ body {
+            background-color: #ffffff; /* fundo branco */
+            color: #000000; /* texto preto */
+        }
+
+        .navbar {
+            background-color: #006400; /* verde escuro */
+        }
+
+        .navbar .nav-link {
+            color: #ffffff !important;
+        }
+
+        h2 {
+            color: #006400; /* verde nos títulos */
+        }
+        h3 {
+            color: #006400; /* verde nos títulos */
+        }
+
+        .titulo{
+            background-color: #006400; /* verde nos títulos */
+        }
+
+        .btn-primary {
+            background-color: #cc0000; /* vermelho */
+            border-color: #cc0000;
+        }
+
+        .btn-primary:hover {
+            background-color: #a00000;
+            border-color: #a00000;
+        }
+
+        footer {
+            background-color: #000000; /* rodapé preto */
+            color: #ffffff;
+            padding: 10px;
+            text-align: center;
+            margin-top: 20px;
+        }
